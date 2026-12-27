@@ -1,0 +1,4 @@
+#!/bin/sh
+
+# Assuming this is a simple shell script that calls the main function of recursive-descent-ast-py with appropriate arguments.
+python3 -m recursive_descent_ast_py

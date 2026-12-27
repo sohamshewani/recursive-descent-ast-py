@@ -1,0 +1,5 @@
+#!/bin/sh
+
+cmd="make test"
+echo $cmd
+$cmd
